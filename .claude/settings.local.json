@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /home/fat/Documents/project/FrontendBanjirGaYa/.env*)",
+      "Bash(grep -E \"\\\\.\\(json|ts|tsx|js|jsx\\)$|^d\")",
+      "Bash(wc -l /home/fat/Documents/project/BackendBanjirGayYa/internal/services/*.go /home/fat/Documents/project/FrontendBanjirGaYa/components/*.tsx /home/fat/Documents/project/FrontendBanjirGaYa/lib/*.tsx)",
+      "Bash(go build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"const {QrCode} = require\\('lucide-react'\\); console.log\\('QrCode exists'\\)\")",
+      "Bash(go get:*)"
+    ]
+  }
+}

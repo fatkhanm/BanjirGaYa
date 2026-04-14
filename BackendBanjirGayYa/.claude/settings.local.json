@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod:*)",
+      "Bash(go build:*)",
+      "Bash(xargs ls:*)",
+      "Bash(grep -E \"\\\\.\\(sql|md|txt|sh\\)$\")",
+      "Bash(go get:*)",
+      "WebFetch(domain:inarisk.bnpb.go.id)",
+      "WebFetch(domain:inarisk1.bnpb.go.id)",
+      "WebFetch(domain:gis.bnpb.go.id)",
+      "WebSearch",
+      "Bash(curl -s \"https://gis.bnpb.go.id/server/rest/services/inarisk?f=json\")",
+      "Bash(curl -s \"https://gis.bnpb.go.id/server/rest/services/inarisk/layer_bahaya_banjir_30/MapServer?f=json\")",
+      "Bash(curl -s \"https://gis.bnpb.go.id/server/rest/services/inarisk/layer_bahaya_banjir_30/MapServer/legend?f=json\")",
+      "Bash(curl:*)"
+    ]
+  }
+}
